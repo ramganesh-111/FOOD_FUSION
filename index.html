@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FOOD FUSION</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍽 FOOD FUSION</h1>
+    <p>Discover Recipes, Nutrition & Cooking Details</p>
+</header>
+
+<div class="container">
+
+    <!-- Search Section -->
+    <div class="search-section">
+
+        <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Food Name..."
+        >
+
+        <button onclick="searchFood()">
+            Search
+        </button>
+
+    </div>
+
+    <!-- Category Filter -->
+    <div class="filter-section">
+
+        <label>Category:</label>
+
+        <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="Breakfast">Breakfast</option>
+            <option value="Rice">Rice</option>
+            <option value="Curry">Curry</option>
+            <option value="Snack">Snack</option>
+            <option value="Street Food">Street Food</option>
+            <option value="Fast Food">Fast Food</option>
+            <option value="Dessert">Dessert</option>
+            <option value="Beverage">Beverage</option>
+            <option value="Healthy Food">Healthy Food</option>
+            <option value="Seafood">Seafood</option>
+            <option value="Bakery">Bakery</option>
+        </select>
+
+    </div>
+
+    <!-- Member Selector -->
+    <div class="member-section">
+
+        <label>Members:</label>
+
+        <select id="members">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="4" selected>4</option>
+            <option value="6">6</option>
+            <option value="8">8</option>
+            <option value="10">10</option>
+        </select>
+
+    </div>
+
+    <!-- Dark Mode -->
+    <div class="darkmode-section">
+
+        <button id="darkModeBtn">
+            Toggle Dark Mode
+        </button>
+
+    </div>
+
+    <!-- Food Details -->
+    <div id="foodDetails">
+
+        <img
+        id="foodImage"
+        src=""
+        alt="Food Image"
+        >
+
+        <h2 id="foodName">
+            Search for a food item
+        </h2>
+
+        <div class="info-grid">
+
+            <div class="info-box">
+                <h3>Category</h3>
+                <p id="category"></p>
+            </div>
+
+            <div class="info-box">
+                <h3>Cuisine</h3>
+                <p id="cuisine"></p>
+            </div>
+
+            <div class="info-box">
+                <h3>Preparation Time</h3>
+                <p id="preparationTime"></p>
+            </div>
+
+            <div class="info-box">
+                <h3>Cooking Time</h3>
+                <p id="cookingTime"></p>
+            </div>
+
+            <div class="info-box">
+                <h3>Total Time</h3>
+                <p id="totalTime"></p>
+            </div>
+
+            <div class="info-box">
+                <h3>Difficulty</h3>
+                <p id="difficulty"></p>
+            </div>
+
+        </div>
+
+        <!-- Nutrition -->
+        <h2>Nutrition Information</h2>
+
+        <div class="nutrition-grid">
+
+            <div class="nutrition-box">
+                <h4>Calories</h4>
+                <p id="calories"></p>
+            </div>
+
+            <div class="nutrition-box">
+                <h4>Protein</h4>
+                <p id="protein"></p>
+            </div>
+
+            <div class="nutrition-box">
+                <h4>Carbs</h4>
+                <p id="carbs"></p>
+            </div>
+
+            <div class="nutrition-box">
+                <h4>Fat</h4>
+                <p id="fat"></p>
+            </div>
+
+        </div>
+
+        <!-- Ingredients -->
+        <h2>Ingredients</h2>
+
+        <ul id="ingredientsList">
+        </ul>
+
+        <!-- Recipe Steps -->
+        <h2>Preparation Process</h2>
+
+        <ol id="stepsList">
+        </ol>
+
+    </div>
+
+    <!-- Error Message -->
+
+    <div id="notFound">
+
+        Food item not found.
+
+    </div>
+
+</div>
+
+<!-- JS Files -->
+
+<script src="foods.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
